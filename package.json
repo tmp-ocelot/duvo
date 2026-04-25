@@ -1,0 +1,10 @@
+{
+  "name": "duvo",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev:backend": "npm run dev -w packages/backend",
+    "dev:frontend": "npm run dev -w packages/frontend",
+    "dev:crm": "npm run dev -w packages/crm"
+  }
+}
